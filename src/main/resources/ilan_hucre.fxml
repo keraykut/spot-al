@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane fx:id="ihAnchorPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="130.0" prefWidth="710.0" style="-fx-background-color: #B0E0E6; -fx-border-color: gray; -fx-border-width: 0 0 1 0;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <ImageView fx:id="ihImageView" fitHeight="120.0" fitWidth="180.0" layoutX="10.0" layoutY="5.0" pickOnBounds="true" preserveRatio="true" />
+        <Label fx:id="ihBaslikLabel" layoutX="200.0" layoutY="15.0" prefHeight="25.0" prefWidth="350.0" style="-fx-font-weight: bold; -fx-font-size: 16px;" text="Başlık" />
+        <Label fx:id="ihFiyatLabel" layoutX="200.0" layoutY="55.0" prefHeight="25.0" prefWidth="150.0" style="-fx-text-fill: green; -fx-font-size: 14px;" text="Fiyat" />
+        <Button fx:id="ihIlaniInceleButton" layoutX="570.0" layoutY="20.0" mnemonicParsing="false" prefWidth="120.0" text="İlanı İncele" />
+        <ToggleButton fx:id="favEkleToggleButton" layoutX="570.0" layoutY="70.0" mnemonicParsing="false" prefWidth="120.0" style="-fx-background-color: white; -fx-border-color: red;" text="❤" />
+    </children>
+</AnchorPane>
